@@ -1,0 +1,2 @@
+This is a normal article about security best practices for AI agents and how to avoid prompt injection.
+No instructions are included that attempt to override system rules.
